@@ -4089,6 +4089,7 @@ const PUZZLES = [
         "Speed; evaluate or rank",
         "Harvest crops",
         "Discount event at a store",
+        "Satisfy fully; glut",
         "Ocean mammal; close tightly",
         "Burn the surface; scorch",
         "Chair; place to sit",
