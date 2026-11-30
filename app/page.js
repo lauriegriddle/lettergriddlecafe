@@ -1741,6 +1741,54 @@ const stories = [
   closingLink: 'https://lettergriddle.com/play',
   closingLinkText: 'Play Letter Griddle 🎨'
 },
+{
+  id: 'legends-of-the-cafe',
+  title: 'Legends of the Cafe',
+  subtitle: 'Earning that status, one word at a time',
+  date: 'November 2026',
+  locked: false,
+  content: [
+    '“Just got that five letter word for—,” Laurel says.',
+    '“Remember to add an s to make it plural,” Josephine reminds.',
+    '“Coffee splatters all over the trivia—” Taylor announces, emerging from the trivia station, then asks, “What are you two doing?”',
+    '“We are earning our Legend status,” Josephine answers, staring fixedly at her phone screen.',
+    '“— for the day,” Laurel adds, as if to acknowledge Taylor and dismiss him all at once.',
+    '“Laurel and Josephine. Letter Griddle legends in our own time,” Taylor chuckles, amusing himself.',
+    '“We’ve got our streaks to keep up in the digital cafe world,” Josephine says, putting down her phone and engaging with Taylor in the actual cafe.',
+    '“Digital cafe world—,” Taylor starts.',
+    '“Here’s how to play,” Laurel says, not only joining the conversation but taking the lead. “First, we build words using the seven letters presented.”',
+    '“Very important to know that reuse is allowed,” Josephine adds.',
+    '“Every word must contain both of the puzzle’s focus letters for that puzzle,” Laurel says.',
+    '“Focus letters are highlighted so you will focus on them when you’re playing,” Josephine says.',
+    'Click click click—click click click—click click click.',
+    '“Isaac, why are you here alone?” Josephine asks.',
+    '“Isaac, are you wet?” Taylor wonders.',
+    '“Splatters and more splat—” Mr. Lindsay booms, entering the cafe and following Isaac’s wet paw prints to the back room.',
+    '“Lending a Paw needs to specify ‘dry’ paws,” Mrs. Lindsay giggles, following the trail.',
+    '“Where were we—words must be at least four letters,” Laurel refocuses the group.',
+    '“Correct words move your status up,” Josephine adds, improving her posture.',
+    '“Music of course is courtesy of Jukebox,” Laurel says.',
+    '“Play along with tunes as you level up,” Josephine says and continues, “The tracks are: Cafe Newbie, Cafe Regular, Cafe Enthusiast, Cafe Connoisseur, Cafe Aficionado, and the most esteemed, Cafe Legend.”',
+    '“Players collect rewards with every correct word based on its length,” Laurel adds.',
+    '🎵 ☕ 🍯 🧈 🥞 👑 🏆 💎',
+    '“Laurel, did you mention that all seven letters will be used to make a pangram?” Josephine asks.',
+    '“Something I’m working on figuring out for this game today,” Laurel shares.',
+    '“Me too,” Josephine concurs.',
+    '“So, let’s see the letters,” Taylor says.',
+    '“S, P, L, T, R, E, A. Need a nine-letter word to earn Legend status,” Josephine proudly states as she shows Taylor her phone.',
+    '“Same!” Laurel shares. “I need the pangram with the letters S, P, L, T, R, E, A.”',
+    '“Yap! Yap!” Isaac makes his re-entry known.',
+    '“So sorry for the splatters!” Mr. Lindsay apologizes, exiting the cafe with drenched Isaac under his arm.',
+    '“We haven’t mentioned yet that the hints have a definition for each word,” Josephine says.',
+    '“Let’s look at what the hint says for our last word,” Laurel suggests.',
+    'Laurel and Josephine both tap the lightbulb icon, find the crown emoji, and read: Splash messily.',
+    '“SPLATTERS!” Laurel and Josephine chime in unison, tap letters into their games, and post their results to their socials.',
+    '“Now what were you saying, Taylor?” Laurel asks.',
+  ],
+  closing: 'Friends, we want all of you to reach Cafe Legend with today’s Letter Griddle Cafe Game.',
+  closingLink: 'https://www.lettergriddlecafe.com/game',
+  closingLinkText: 'Play the Letter Griddle Cafe Game',
+},
 ];
 
 // Puzzle data - expandable for future puzzles
@@ -2736,6 +2784,27 @@ const puzzles = {
   ],
   didYouKnow: 'When you do something kind for someone else, it can activate the brain\'s reward centers, much like receiving a reward does.'
 },
+'legends-of-the-cafe': {
+  id: 'legends-of-the-cafe',
+  title: 'Letter Griddle Cafe Game',
+  category: 'Game Time',
+  words: ['WORD', 'MUSIC', 'NEWBIE', 'PANGRAM', 'LEGENDS'],
+  hints: [
+    'What you build from seven letters',
+    'Courtesy of Jukebox',
+    'The first track on the way up',
+    'Uses all seven letters at least once',
+    'What Laurel and Josephine are earning status as',
+  ],
+  revealed: [
+    { pos: 1, letter: 'O' },
+    { pos: 3, letter: 'I' },
+    { pos: 4, letter: 'I' },
+    { pos: 1, letter: 'A' },
+    { pos: 3, letter: 'E' },
+  ],
+  didYouKnow: 'Playing a word game daily offers consistent mental stimulation, can help build vocabulary, and many players find it a relaxing daily habit. Fresh, bite-sized puzzles make it easy to build a routine. 🔥',
+},
 };
 
 // Mobile touch optimization styles - reusable objects
@@ -3283,6 +3352,7 @@ const [showCastModal, setShowCastModal] = useState(false);
   <h2>Come for the trivia, pancakes, and coffee. Stay for the tea.</h2>
   <a href="https://griddlefalls.com" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
     ☕ Play Griddle Falls where it's always trivia night at the cafe
+    </a>
     <br />
 <a href="https://www.lettergriddlecafe.com/game" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
   👑 Play the Letter Griddle Cafe Game
@@ -3291,7 +3361,6 @@ const [showCastModal, setShowCastModal] = useState(false);
 <a href="https://www.lettergriddlecafe.com/jukebox" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
   🎵 Play the Letter Griddle Jukebox
 </a>
-  </a>
 </div>
             {(() => {
   const reversed = [...stories].reverse();
