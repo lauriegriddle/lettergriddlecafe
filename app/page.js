@@ -3283,6 +3283,14 @@ const [showCastModal, setShowCastModal] = useState(false);
   <h2>Come for the trivia, pancakes, and coffee. Stay for the tea.</h2>
   <a href="https://griddlefalls.com" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
     ☕ Play Griddle Falls where it's always trivia night at the cafe
+    <br />
+<a href="https://www.lettergriddlecafe.com/game" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
+  ☕ Play the Letter Griddle Cafe Game
+</a>
+<br />
+<a href="https://www.lettergriddlecafe.com/jukebox" className="footer-link" style={{color: '#8B5A2B'}} target="_blank" rel="noopener noreferrer">
+  🎵 Play the Letter Griddle Jukebox
+</a>
   </a>
 </div>
             {(() => {
