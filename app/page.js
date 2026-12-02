@@ -139,7 +139,7 @@ const characters = [
     name: 'Griddles',
     emoji: '🐈',
     bio: [
-      'Coming soon...',
+      'Purr-fect cafe companion',
       'Emerges at interesting times',
     ],
     funFacts: [
